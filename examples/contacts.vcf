@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Ada Lovelace
+TEL;TYPE=CELL:+44 20 7946 0001
+EMAIL:ada@example.com
+ORG:Analytical Engines Ltd
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Alan Turing
+EMAIL:alan@example.com
+END:VCARD
